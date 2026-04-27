@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Esp32ComApp", "Esp32ComApp\Esp32ComApp.csproj", "{7FD66BF8-92E5-4842-86EE-C278AB7E37C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Esp32ComApp.Tests", "Esp32ComApp.Tests\Esp32ComApp.Tests.csproj", "{4498CE7C-83F7-454B-AB51-8627DF272E9C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7FD66BF8-92E5-4842-86EE-C278AB7E37C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FD66BF8-92E5-4842-86EE-C278AB7E37C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FD66BF8-92E5-4842-86EE-C278AB7E37C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FD66BF8-92E5-4842-86EE-C278AB7E37C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4498CE7C-83F7-454B-AB51-8627DF272E9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4498CE7C-83F7-454B-AB51-8627DF272E9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4498CE7C-83F7-454B-AB51-8627DF272E9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4498CE7C-83F7-454B-AB51-8627DF272E9C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20E84878-8FB6-442B-8C4E-C82D0F2C279F}
+	EndGlobalSection
+EndGlobal
